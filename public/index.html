@@ -2,177 +2,165 @@
 <html lang="en">
 
 <head>
-
     <meta charset="utf-8">
     <meta name="robots" content="all,follow">
     <meta name="googlebot" content="index,follow,snippet,archive">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="WeaveSocks Demo App">
-    <meta name="author" content="Ondrej Svestka | ondrejsvestka.cz">
-    <meta name="keywords" content="">
+    <meta name="description" content="WeaveSocks - colourful, comfy and slightly ridiculous socks, delivered.">
+    <meta name="theme-color" content="#0f172a">
 
-    <title>
-        WeaveSocks
-    </title>
+    <title>WeaveSocks</title>
 
-    <meta name="keywords" content="">
-
-    <link href='https://fonts.googleapis.com/css?family=Roboto:400,500,700,300,100'
-          rel='stylesheet' type='text/css'>
-
-    <!-- styles -->
+    <!-- shared styles (topbar, navbar, modals and footer rely on these) -->
     <link href="css/font-awesome.css" rel="stylesheet">
     <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/animate.min.css" rel="stylesheet">
-    <link href="css/owl.carousel.css" rel="stylesheet">
-    <link href="css/owl.theme.css" rel="stylesheet">
-
-    <!-- theme stylesheet -->
     <link href="css/style.blue.css" rel="stylesheet" id="theme-stylesheet">
-
-    <!-- your stylesheet with modifications -->
     <link href="css/custom.css" rel="stylesheet">
 
-    <script src="js/respond.min.js"></script>
+    <!-- home page styles -->
+    <link href="css/home.css" rel="stylesheet">
 
     <link rel="shortcut icon" href="favicon.png">
-
-
 </head>
 
-<body>
+<body class="home">
+
+<a class="hp-skip" href="#home-main">Skip to content</a>
 
 <div id="topbar"></div>
 <div id="navbar"></div>
 
-<div id="all">
+<main id="home-main">
 
-    <div id="content">
-
-        <div class="container">
-            <div class="col-md-12">
-                <div id="main-slider">
-                    <div class="item">
-                        <a href="detail.html?id=6d62d909-f957-430e-8689-b5129c0bb75e">
-                            <img class="img-responsive" src="img/weave1.jpg" alt="">
-                        </a>
-                    </div>
-                    <div class="item">
-                        <a href="detail.html?id=6d62d909-f957-430e-8689-b5129c0bb75e">
-                            <img class="img-responsive" src="img/weave2.jpg" alt="">
-                        </a>
-                    </div>
-                    <div class="item">
-                        <a href="detail.html?id=6d62d909-f957-430e-8689-b5129c0bb75e">
-                            <img class="img-responsive" src="img/weave3.jpg" alt="">
-                        </a>
-                    </div>
+    <!-- Hero -->
+    <section class="hp-hero" aria-labelledby="hp-hero-title">
+        <div class="hp-container hp-hero__inner">
+            <div class="hp-hero__copy">
+                <span class="hp-eyebrow"><i class="fa fa-star" aria-hidden="true"></i> New season, same great feet</span>
+                <h1 id="hp-hero-title" class="hp-hero__title">
+                    Socks worth <span class="hp-highlight">showing off</span>.
+                </h1>
+                <p class="hp-hero__lead">
+                    Bold colours, clever knits and a little bit of magic. Find the pair that says
+                    exactly what your shoes can't.
+                </p>
+                <div class="hp-hero__actions">
+                    <a class="hp-btn hp-btn--primary hp-btn--lg" href="category.html">
+                        Shop the collection <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a class="hp-btn hp-btn--ghost hp-btn--lg" href="#hp-featured">Hot this week</a>
                 </div>
-                <!-- /#main-slider -->
+                <ul class="hp-hero__stats" aria-label="Store highlights">
+                    <li><strong id="hp-stat-styles">&ndash;</strong><span>styles in stock</span></li>
+                    <li><strong id="hp-stat-tags">&ndash;</strong><span>categories</span></li>
+                    <li><strong>100%</strong><span>satisfaction</span></li>
+                </ul>
+            </div>
+
+            <div class="hp-hero__visual" aria-hidden="true">
+                <div class="hp-collage" id="hp-collage">
+                    <div class="hp-collage__tile hp-collage__tile--a hp-skeleton"></div>
+                    <div class="hp-collage__tile hp-collage__tile--b hp-skeleton"></div>
+                    <div class="hp-collage__tile hp-collage__tile--c hp-skeleton"></div>
+                </div>
+                <a class="hp-hero__spotlight" id="hp-spotlight" href="category.html" hidden></a>
             </div>
         </div>
+    </section>
 
-        <!-- *** ADVANTAGES HOMEPAGE ***
-_________________________________________________________ -->
-        <div id="advantages">
-
-            <div class="container">
-                <div class="same-height-row">
-                    <div class="col-sm-4">
-                        <div class="box same-height clickable">
-                            <div class="icon"><i class="fa fa-heart"></i>
-                            </div>
-
-                            <h3><a href="#">We love socks!</a></h3>
-                            <p>Fun fact: Socks were invented by woolly mammoths
-                                to keep warm. They died out because stupid
-                                humans had to cut their legs off to get their
-                                socks.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-sm-4">
-                        <div class="box same-height clickable">
-                            <div class="icon"><i class="fa fa-tags"></i>
-                            </div>
-
-                            <h3><a href="#">Best prices</a></h3>
-                            <p>We price check our socks with trained monkeys
-                                back at the office.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-sm-4">
-                        <div class="box same-height clickable">
-                            <div class="icon"><i class="fa fa-thumbs-up"></i>
-                            </div>
-
-                            <h3><a href="#">100% satisfaction guaranteed</a>
-                            </h3>
-                            <p>Free returns on most items. Hamsters are
-                                non-returnable once spoken to.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- /.row -->
-
+    <!-- Categories -->
+    <section class="hp-section hp-section--tight" aria-labelledby="hp-cats-title">
+        <div class="hp-container">
+            <div class="hp-section__head hp-section__head--row">
+                <h2 id="hp-cats-title" class="hp-section__title hp-section__title--sm">Shop by category</h2>
+                <a class="hp-link" href="category.html">Browse everything <i class="fa fa-angle-right" aria-hidden="true"></i></a>
             </div>
-            <!-- /.container -->
-
+            <ul class="hp-chips" id="hp-tags">
+                <li><a class="hp-chip" href="category.html">All socks</a></li>
+            </ul>
         </div>
-        <!-- /#advantages -->
+    </section>
 
-        <!-- *** ADVANTAGES END *** -->
-
-        <!-- *** HOT PRODUCT SLIDESHOW ***
-_________________________________________________________ -->
-        <div id="hot">
-
-            <div class="box">
-                <div class="container">
-                    <div class="col-md-12">
-                        <h2>Hot this week</h2>
-                    </div>
+    <!-- Featured products -->
+    <section class="hp-section" id="hp-featured" aria-labelledby="hp-featured-title">
+        <div class="hp-container">
+            <div class="hp-section__head hp-section__head--row">
+                <div>
+                    <span class="hp-kicker">Trending now</span>
+                    <h2 id="hp-featured-title" class="hp-section__title">Hot this week</h2>
                 </div>
+                <a class="hp-btn hp-btn--outline" href="category.html">View all socks</a>
             </div>
 
-            <div class="container">
-                <div class="product-slider" id="hot-slider">
-                </div>
-                <!-- /.product-slider -->
+            <div class="hp-grid" id="hp-products" aria-live="polite">
+                <div class="hp-card hp-card--skeleton"><div class="hp-card__media hp-skeleton"></div><div class="hp-card__body"><span class="hp-skeleton hp-skeleton--line"></span><span class="hp-skeleton hp-skeleton--line hp-skeleton--short"></span></div></div>
+                <div class="hp-card hp-card--skeleton"><div class="hp-card__media hp-skeleton"></div><div class="hp-card__body"><span class="hp-skeleton hp-skeleton--line"></span><span class="hp-skeleton hp-skeleton--line hp-skeleton--short"></span></div></div>
+                <div class="hp-card hp-card--skeleton"><div class="hp-card__media hp-skeleton"></div><div class="hp-card__body"><span class="hp-skeleton hp-skeleton--line"></span><span class="hp-skeleton hp-skeleton--line hp-skeleton--short"></span></div></div>
+                <div class="hp-card hp-card--skeleton"><div class="hp-card__media hp-skeleton"></div><div class="hp-card__body"><span class="hp-skeleton hp-skeleton--line"></span><span class="hp-skeleton hp-skeleton--line hp-skeleton--short"></span></div></div>
             </div>
-            <!-- /.container -->
-
         </div>
-        <!-- /#hot -->
+    </section>
 
-        <!-- *** HOT END *** -->
+    <!-- Value props -->
+    <section class="hp-section hp-section--muted" aria-labelledby="hp-values-title">
+        <div class="hp-container">
+            <h2 id="hp-values-title" class="hp-sr-only">Why WeaveSocks</h2>
+            <div class="hp-values">
+                <div class="hp-value">
+                    <span class="hp-value__icon hp-value__icon--rose"><i class="fa fa-heart" aria-hidden="true"></i></span>
+                    <h3>We love socks!</h3>
+                    <p>Fun fact: socks were invented by woolly mammoths to keep warm. We've been
+                        obsessed ever since.</p>
+                </div>
+                <div class="hp-value">
+                    <span class="hp-value__icon hp-value__icon--blue"><i class="fa fa-tags" aria-hidden="true"></i></span>
+                    <h3>Best prices</h3>
+                    <p>We price check our socks with trained monkeys back at the office.</p>
+                </div>
+                <div class="hp-value">
+                    <span class="hp-value__icon hp-value__icon--green"><i class="fa fa-thumbs-up" aria-hidden="true"></i></span>
+                    <h3>100% satisfaction guaranteed</h3>
+                    <p>Free returns on most items. Hamsters are non-returnable once spoken to.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    </div>
-    <!-- /#content -->
+    <!-- Club / account CTA -->
+    <section class="hp-section" aria-labelledby="hp-club-title">
+        <div class="hp-container">
+            <div class="hp-cta">
+                <div class="hp-cta__copy">
+                    <span class="hp-kicker hp-kicker--light">The sock club</span>
+                    <h2 id="hp-club-title" class="hp-cta__title">Your sock drawer deserves better.</h2>
+                    <p class="hp-cta__text" id="hp-cta-text">Create an account to track orders, save your
+                        details and check out faster.</p>
+                </div>
+                <div class="hp-cta__actions" id="hp-cta-actions">
+                    <a class="hp-btn hp-btn--light hp-btn--lg" href="#" data-toggle="modal"
+                       data-target="#register-modal">Create an account</a>
+                    <a class="hp-btn hp-btn--ghost-light hp-btn--lg" href="#" data-toggle="modal"
+                       data-target="#login-modal">Log in</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <div id="footer"></div>
+</main>
 
-</div>
-<!-- /#all -->
+<div id="footer"></div>
 
+<div class="hp-toast" id="hp-toast" role="status" aria-live="polite" hidden></div>
 
-<!-- *** SCRIPTS TO INCLUDE ***
-_________________________________________________________ -->
+<!-- *** SCRIPTS TO INCLUDE *** -->
 <script src="js/jquery-1.11.0.min.js"></script>
 <script src="js/bootstrap.min.js"></script>
 <script src="js/js.cookie.js"></script>
-<script src="js/client.js"></script>
 <script src="js/jquery.cookie.js"></script>
-<script src="js/waypoints.min.js"></script>
-<script src="js/modernizr.js"></script>
-<script src="js/bootstrap-hover-dropdown.js"></script>
-<script src="js/owl.carousel.min.js"></script>
-<script src="js/front.js"></script>
 <script src="js/jquery.query-object.js"></script>
 <script src="js/client.js"></script>
+<script src="js/home.js"></script>
 <script>
-
     $(document).ready(function () {
         $.ajaxSetup({
             contentType: "application/json; charset=utf-8"
@@ -183,59 +171,8 @@ _________________________________________________________ -->
         $("#navbar").load("navbar.html");
         $("#footer").load("footer.html");
 
-        $.getJSON('/catalogue', {size: 5}, function (data) {
-            if (data != null) {
-                $.each(data, function (index, element) {
-                    $('#hot-slider').append(
-                            '<div class="item">\
-                            <div class="product">\
-                                <div class="flip-container">\
-                                    <div class="flipper">\
-                                        <div class="front">\
-                                            <a href="detail.html?id=' + element.id + '">\
-                                            <img src="' + element.imageUrl[0] + '" alt="" class="img-responsive">\
-                                        </a>\
-                                    </div>\
-                                    <div class="back">\
-                                        <a href="detail.html?id=' + element.id + '">\
-                                            <img src="' + element.imageUrl[1] + '" alt="" class="img-responsive">\
-                                        </a>\
-                                    </div>\
-                                </div>\
-                            </div>\
-                            <a href="detail.html?id=' + element.id + '" class="invisible">\
-                                <img src="' + element.imageUrl[0] + '" alt="" class="img-responsive">\
-                            </a>\
-                            <div class="text">\
-                                <h3><a href="detail.html?id=' + element.id + '">' + element.name + '</a></h3>\
-                                <p class="price">$' + element.price + '</p>\
-                            </div>\
-                        </div>\
-                    </div>'
-                    );
-                });
-                $('.product-slider').owlCarousel({
-                    navigation: true, // Show next and prev buttons
-                    slideSpeed: 300,
-                    paginationSpeed: 400,
-                    afterInit: function () {
-                        $('.product-slider .item').css('visibility', 'visible');
-                    }
-                });
-
-                $('#main-slider').owlCarousel({
-                    navigation: true, // Show next and prev buttons
-                    slideSpeed: 300,
-                    paginationSpeed: 400,
-                    autoPlay: true,
-                    stopOnHover: true,
-                    singleItem: true,
-                    afterInit: ''
-                });
-
-            }
-        });
-    })
+        WeaveHome.init();
+    });
 </script>
 </body>
 
