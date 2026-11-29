@@ -41,9 +41,35 @@
   });
 
   app.get("/orders/*", function (req, res, next) {
+    var logged_in = req.cookies.logged_in;
+    if (!logged_in || !req.session.customerId) {
+      return helpers.respondStatus(res, 401);
+    }
+    var custId = req.session.customerId;
     var url = endpoints.ordersUrl + req.url.toString();
-    request.get(url).pipe(res);
+    request.get(url, function (error, response, body) {
+      if (error) {
+        return next(error);
+      }
+      if (response.statusCode === 404) {
+        return helpers.respondStatus(res, 404);
+      }
+      var order;
+      try {
+        order = JSON.parse(body);
+      } catch (e) {
+        return helpers.respondStatus(res, 502);
+      }
+      if (order.customerId && order.customerId !== custId) {
+        return helpers.respondStatus(res, 403);
+      }
+      if (order.customer && order.customer.id && order.customer.id !== custId) {
+        return helpers.respondStatus(res, 403);
+      }
+      helpers.respondStatusBody(res, response.statusCode, body);
+    });
   });
+
 
   app.post("/orders", function(req, res, next) {
     console.log("Request received with body: " + JSON.stringify(req.body));

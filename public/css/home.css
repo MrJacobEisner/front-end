@@ -1,0 +1,428 @@
+/* =========================================================
+   WeaveSocks home — scoped modernization
+   Loaded only from index.html; does not restyle other pages.
+   ========================================================= */
+
+.page-home {
+  --ws-ink: #14232b;
+  --ws-muted: #4a5d68;
+  --ws-mist: #e6eef2;
+  --ws-foam: #f4f8fa;
+  --ws-teal: #1f7a74;
+  --ws-teal-deep: #145652;
+  --ws-coral: #e4573d;
+  --ws-coral-deep: #c9432c;
+  --ws-line: rgba(20, 35, 43, 0.12);
+  --ws-shadow: 0 18px 40px rgba(20, 35, 43, 0.08);
+  --ws-radius: 14px;
+  --ws-font-display: "Syne", "Trebuchet MS", sans-serif;
+  --ws-font-body: "Outfit", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(31, 122, 116, 0.12), transparent 60%),
+    radial-gradient(900px 420px at 100% 0%, rgba(228, 87, 61, 0.08), transparent 55%),
+    linear-gradient(180deg, var(--ws-foam) 0%, var(--ws-mist) 100%);
+  color: var(--ws-ink);
+  font-family: var(--ws-font-body);
+}
+
+.page-home #all,
+.page-home #content {
+  background: transparent;
+}
+
+.page-home #content {
+  padding: 0;
+}
+
+/* ---------- Chrome: light restyle so hero reads as one page ---------- */
+.page-home #top {
+  background: rgba(244, 248, 250, 0.96) !important;
+  border-bottom: 1px solid var(--ws-line);
+  font-family: var(--ws-font-body);
+}
+
+.page-home #top .offer {
+  color: var(--ws-muted) !important;
+}
+
+.page-home #top a {
+  color: var(--ws-ink) !important;
+}
+
+.page-home #top .offer a:not(.btn) {
+  color: var(--ws-muted) !important;
+}
+
+.page-home #top ul.menu > li a {
+  color: var(--ws-muted) !important;
+}
+
+.page-home #top ul.menu > li + li:before {
+  color: rgba(20, 35, 43, 0.28) !important;
+}
+
+.page-home #top .btn-success {
+  background: var(--ws-teal) !important;
+  border-color: var(--ws-teal) !important;
+  color: #fff !important;
+}
+
+.page-home .navbar,
+.page-home .navbar.navbar-default {
+  background: rgba(244, 248, 250, 0.98) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--ws-line) !important;
+  margin-bottom: 0 !important;
+  box-shadow: none !important;
+  font-family: var(--ws-font-body);
+}
+
+.page-home .navbar-default .navbar-nav > li > a {
+  color: var(--ws-ink) !important;
+  font-weight: 500;
+}
+
+.page-home .navbar-default .navbar-nav > li > a:hover {
+  color: var(--ws-teal) !important;
+}
+
+/* ---------- Hero ---------- */
+.ws-hero {
+  position: relative;
+  min-height: calc(100vh - 120px);
+  min-height: max(560px, calc(100vh - 120px));
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.ws-hero__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.ws-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  display: block;
+  transform: scale(1.08);
+  animation: ws-kenburns 18s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.ws-hero__veil {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(105deg, rgba(244, 248, 250, 0.94) 0%, rgba(244, 248, 250, 0.78) 38%, rgba(244, 248, 250, 0.18) 68%, rgba(20, 35, 43, 0.15) 100%),
+    linear-gradient(0deg, rgba(20, 35, 43, 0.35) 0%, transparent 42%);
+  pointer-events: none;
+}
+
+.ws-hero__inner {
+  position: relative;
+  z-index: 2;
+  width: min(720px, calc(100% - 3rem));
+  margin: 0 auto 0 6vw;
+  padding: clamp(3rem, 8vh, 5.5rem) 0 clamp(3.5rem, 9vh, 6rem);
+  animation: ws-rise 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ws-hero__brand {
+  margin: 0 0 0.85rem;
+  font-family: var(--ws-font-display);
+  font-weight: 800;
+  font-size: clamp(2.75rem, 7vw, 5.25rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--ws-ink);
+}
+
+.ws-hero__headline {
+  margin: 0 0 1rem;
+  max-width: 16ch;
+  font-family: var(--ws-font-display);
+  font-weight: 700;
+  font-size: clamp(1.55rem, 3.4vw, 2.35rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--ws-teal-deep);
+}
+
+.ws-hero__lede {
+  margin: 0 0 1.75rem;
+  max-width: 38ch;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.55;
+  color: var(--ws-muted);
+}
+
+.ws-hero__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.ws-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.85rem;
+  padding: 0.7rem 1.35rem;
+  border-radius: 999px;
+  font-family: var(--ws-font-body);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  text-decoration: none !important;
+  transition: transform 200ms ease, background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+
+.ws-btn:hover,
+.ws-btn:focus {
+  transform: translateY(-2px);
+}
+
+.ws-btn--primary {
+  background: var(--ws-coral);
+  color: #fff !important;
+  border: 2px solid var(--ws-coral);
+}
+
+.ws-btn--primary:hover,
+.ws-btn--primary:focus {
+  background: var(--ws-coral-deep);
+  border-color: var(--ws-coral-deep);
+  color: #fff !important;
+}
+
+.ws-btn--ghost {
+  background: rgba(244, 248, 250, 0.55);
+  color: var(--ws-ink) !important;
+  border: 2px solid rgba(20, 35, 43, 0.22);
+  backdrop-filter: blur(6px);
+}
+
+.ws-btn--ghost:hover,
+.ws-btn--ghost:focus {
+  border-color: var(--ws-teal);
+  color: var(--ws-teal-deep) !important;
+}
+
+/* ---------- Promise strip ---------- */
+.ws-promise {
+  padding: clamp(2.5rem, 6vw, 4rem) 6vw;
+  border-bottom: 1px solid var(--ws-line);
+}
+
+.ws-promise__inner {
+  max-width: 720px;
+  animation: ws-rise 800ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+}
+
+.ws-promise__title {
+  margin: 0 0 0.65rem;
+  font-family: var(--ws-font-display);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  letter-spacing: -0.02em;
+  color: var(--ws-ink);
+}
+
+.ws-promise__text {
+  margin: 0;
+  max-width: 48ch;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--ws-muted);
+}
+
+/* ---------- Hot products ---------- */
+.ws-hot {
+  padding: clamp(2.75rem, 7vw, 4.5rem) 6vw clamp(4rem, 9vw, 6rem);
+}
+
+.ws-hot__header {
+  margin-bottom: 1.75rem;
+  max-width: 40rem;
+}
+
+.page-home #hot h2.ws-hot__title,
+.page-home .ws-promise__title,
+.page-home .ws-hero__headline {
+  text-transform: none !important;
+  color: var(--ws-ink) !important;
+}
+
+.page-home #hot h2.ws-hot__title {
+  margin: 0 0 0.4rem;
+  font-family: var(--ws-font-display);
+  font-weight: 700;
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  letter-spacing: -0.02em;
+  text-align: left !important;
+}
+
+.ws-hot__subtitle {
+  margin: 0;
+  color: var(--ws-muted);
+  font-size: 1.02rem;
+}
+
+.ws-hot__grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.ws-product {
+  background: #fff;
+  border: 1px solid var(--ws-line);
+  border-radius: var(--ws-radius);
+  box-shadow: var(--ws-shadow);
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(18px);
+  animation: ws-rise 700ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.ws-product:nth-child(1) { animation-delay: 80ms; }
+.ws-product:nth-child(2) { animation-delay: 160ms; }
+.ws-product:nth-child(3) { animation-delay: 240ms; }
+.ws-product:nth-child(4) { animation-delay: 320ms; }
+.ws-product:nth-child(5) { animation-delay: 400ms; }
+
+.ws-product__link {
+  display: block;
+  color: inherit;
+  text-decoration: none !important;
+  height: 100%;
+}
+
+.ws-product__media {
+  aspect-ratio: 1 / 1;
+  background: var(--ws-mist);
+  overflow: hidden;
+}
+
+.ws-product__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 420ms ease;
+}
+
+.ws-product__link:hover .ws-product__media img,
+.ws-product__link:focus .ws-product__media img {
+  transform: scale(1.05);
+}
+
+.ws-product__meta {
+  padding: 0.95rem 1rem 1.1rem;
+}
+
+.ws-product__name {
+  margin: 0 0 0.35rem;
+  font-family: var(--ws-font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ws-ink);
+}
+
+.ws-product__price {
+  margin: 0;
+  font-weight: 600;
+  color: var(--ws-teal-deep);
+}
+
+/* ---------- Footer breathing room on home ---------- */
+.page-home #footer {
+  margin-top: 0;
+}
+
+/* ---------- Motion ---------- */
+@keyframes ws-rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ws-kenburns {
+  from {
+    transform: scale(1.08) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.16) translate3d(-2%, -1%, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ws-hero__img,
+  .ws-hero__inner,
+  .ws-promise__inner,
+  .ws-product,
+  .ws-btn,
+  .ws-product__media img {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+  .ws-hot__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .ws-hero {
+    min-height: calc(100vh - 160px);
+    align-items: flex-end;
+  }
+
+  .ws-hero__inner {
+    width: calc(100% - 2rem);
+    margin: 0 1rem;
+    padding-bottom: 2.75rem;
+  }
+
+  .ws-hero__brand {
+    font-size: clamp(2.4rem, 12vw, 3.4rem);
+  }
+
+  .ws-hero__veil {
+    background:
+      linear-gradient(180deg, rgba(244, 248, 250, 0.35) 0%, rgba(244, 248, 250, 0.82) 48%, rgba(244, 248, 250, 0.96) 100%),
+      linear-gradient(0deg, rgba(20, 35, 43, 0.2), transparent 50%);
+  }
+
+  .ws-hot__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+  }
+
+  .ws-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .ws-hot__grid {
+    grid-template-columns: 1fr;
+  }
+}

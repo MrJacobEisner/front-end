@@ -99,19 +99,13 @@
 
   /* TODO: Add documentation */
   helpers.getCustomerId = function(req, env) {
-    // Check if logged in. Get customer Id
     var logged_in = req.cookies.logged_in;
-
-    // TODO REMOVE THIS, SECURITY RISK
-    if (env == "development" && req.query.custId != null) {
-      return req.query.custId;
-    }
 
     if (!logged_in) {
       if (!req.session.id) {
         throw new Error("User not logged in.");
       }
-      // Use Session ID instead
+      // Guest cart identity uses the session id until login.
       return req.session.id;
     }
 
