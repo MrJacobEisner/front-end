@@ -9,29 +9,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="WeaveSocks Demo App">
     <meta name="author" content="Ondrej Svestka | ondrejsvestka.cz">
-    <meta name="keywords" content="">
+    <meta name="theme-color" content="#0f172a">
 
     <title>
         WeaveSocks
     </title>
 
-    <meta name="keywords" content="">
-
-    <link href='https://fonts.googleapis.com/css?family=Roboto:400,500,700,300,100'
-          rel='stylesheet' type='text/css'>
+    <link href="https://fonts.googleapis.com/css?family=Inter:400,500,600,700,800&display=swap"
+          rel="stylesheet" type="text/css">
 
     <!-- styles -->
     <link href="css/font-awesome.css" rel="stylesheet">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/animate.min.css" rel="stylesheet">
-    <link href="css/owl.carousel.css" rel="stylesheet">
-    <link href="css/owl.theme.css" rel="stylesheet">
 
     <!-- theme stylesheet -->
     <link href="css/style.blue.css" rel="stylesheet" id="theme-stylesheet">
 
     <!-- your stylesheet with modifications -->
     <link href="css/custom.css" rel="stylesheet">
+
+    <!-- modern home page theme -->
+    <link href="css/home.css" rel="stylesheet">
 
     <script src="js/respond.min.js"></script>
 
@@ -40,7 +39,7 @@
 
 </head>
 
-<body>
+<body class="home">
 
 <div id="topbar"></div>
 <div id="navbar"></div>
@@ -49,104 +48,102 @@
 
     <div id="content">
 
-        <div class="container">
-            <div class="col-md-12">
-                <div id="main-slider">
-                    <div class="item">
-                        <a href="detail.html?id=6d62d909-f957-430e-8689-b5129c0bb75e">
-                            <img class="img-responsive" src="img/weave1.jpg" alt="">
-                        </a>
+        <!-- *** HERO *** -->
+        <section class="home-hero">
+            <div class="home-container home-hero-inner">
+                <div>
+                    <span class="home-eyebrow"><span class="dot"></span> New socks dropping weekly</span>
+                    <h1>Socks that do more than <span class="grad">keep you warm.</span></h1>
+                    <p class="lead">Bold colours, ridiculous patterns and surprisingly good engineering.
+                        Find the pair that matches your personality &mdash; not your shoes.</p>
+                    <div class="home-hero-actions">
+                        <a href="category.html" class="home-btn home-btn-primary">Shop all socks <i class="fa fa-arrow-right"></i></a>
+                        <a href="#hot" class="home-btn home-btn-ghost">Hot this week</a>
                     </div>
-                    <div class="item">
-                        <a href="detail.html?id=6d62d909-f957-430e-8689-b5129c0bb75e">
-                            <img class="img-responsive" src="img/weave2.jpg" alt="">
-                        </a>
-                    </div>
-                    <div class="item">
-                        <a href="detail.html?id=6d62d909-f957-430e-8689-b5129c0bb75e">
-                            <img class="img-responsive" src="img/weave3.jpg" alt="">
-                        </a>
-                    </div>
+                    <ul class="home-stats">
+                        <li><strong id="stat-styles">&ndash;</strong><span>sock styles</span></li>
+                        <li><strong id="stat-tags">&ndash;</strong><span>categories</span></li>
+                        <li><strong>100%</strong><span>satisfaction</span></li>
+                    </ul>
                 </div>
-                <!-- /#main-slider -->
-            </div>
-        </div>
-
-        <!-- *** ADVANTAGES HOMEPAGE ***
-_________________________________________________________ -->
-        <div id="advantages">
-
-            <div class="container">
-                <div class="same-height-row">
-                    <div class="col-sm-4">
-                        <div class="box same-height clickable">
-                            <div class="icon"><i class="fa fa-heart"></i>
-                            </div>
-
-                            <h3><a href="#">We love socks!</a></h3>
-                            <p>Fun fact: Socks were invented by woolly mammoths
-                                to keep warm. They died out because stupid
-                                humans had to cut their legs off to get their
-                                socks.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-sm-4">
-                        <div class="box same-height clickable">
-                            <div class="icon"><i class="fa fa-tags"></i>
-                            </div>
-
-                            <h3><a href="#">Best prices</a></h3>
-                            <p>We price check our socks with trained monkeys
-                                back at the office.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-sm-4">
-                        <div class="box same-height clickable">
-                            <div class="icon"><i class="fa fa-thumbs-up"></i>
-                            </div>
-
-                            <h3><a href="#">100% satisfaction guaranteed</a>
-                            </h3>
-                            <p>Free returns on most items. Hamsters are
-                                non-returnable once spoken to.</p>
-                        </div>
-                    </div>
+                <div class="home-hero-media" aria-hidden="false">
+                    <div class="photo" role="img" aria-label="Striped socks"></div>
+                    <a class="home-featured" id="hero-featured" href="category.html">
+                        <img src="img/weave1.jpg" alt="">
+                        <span>
+                            <small>Featured pick</small>
+                            <strong class="name">Browse the catalogue</strong>
+                            <span class="price"></span>
+                        </span>
+                    </a>
                 </div>
-                <!-- /.row -->
-
             </div>
-            <!-- /.container -->
+        </section>
+        <!-- *** HERO END *** -->
 
-        </div>
-        <!-- /#advantages -->
+        <!-- *** CATEGORIES *** -->
+        <section class="home-categories">
+            <div class="home-container">
+                <ul class="home-chips" id="home-tags" aria-label="Shop by category"></ul>
+            </div>
+        </section>
 
-        <!-- *** ADVANTAGES END *** -->
-
-        <!-- *** HOT PRODUCT SLIDESHOW ***
-_________________________________________________________ -->
-        <div id="hot">
-
-            <div class="box">
-                <div class="container">
-                    <div class="col-md-12">
+        <!-- *** HOT PRODUCTS *** -->
+        <section id="hot" class="home-section">
+            <div class="home-container">
+                <div class="home-section-head">
+                    <div>
                         <h2>Hot this week</h2>
+                        <p>The pairs everyone is putting on their feet right now.</p>
+                    </div>
+                    <a class="home-link" href="category.html">View all socks <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="home-products" id="hot-products">
+                    <div class="home-skeleton"></div>
+                    <div class="home-skeleton"></div>
+                    <div class="home-skeleton"></div>
+                    <div class="home-skeleton"></div>
+                    <div class="home-skeleton"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- *** ADVANTAGES *** -->
+        <section id="advantages" class="home-section" style="padding-top: 0">
+            <div class="home-container">
+                <div class="home-values">
+                    <div class="home-value">
+                        <div class="icon"><i class="fa fa-heart"></i></div>
+                        <h3>We love socks!</h3>
+                        <p>Fun fact: Socks were invented by woolly mammoths to keep warm. They died out because
+                            stupid humans had to cut their legs off to get their socks.</p>
+                    </div>
+                    <div class="home-value">
+                        <div class="icon"><i class="fa fa-tags"></i></div>
+                        <h3>Best prices</h3>
+                        <p>We price check our socks with trained monkeys back at the office.</p>
+                    </div>
+                    <div class="home-value">
+                        <div class="icon"><i class="fa fa-thumbs-up"></i></div>
+                        <h3>100% satisfaction guaranteed</h3>
+                        <p>Free returns on most items. Hamsters are non-returnable once spoken to.</p>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <div class="container">
-                <div class="product-slider" id="hot-slider">
+        <!-- *** PROMO *** -->
+        <section class="home-section" style="padding-top: 0">
+            <div class="home-container">
+                <div class="home-promo">
+                    <div>
+                        <h2>Offer of the day</h2>
+                        <p>Buy 1000 socks, get a shoe for free!</p>
+                    </div>
+                    <a href="category.html" class="home-btn home-btn-ghost">Start shopping <i class="fa fa-arrow-right"></i></a>
                 </div>
-                <!-- /.product-slider -->
             </div>
-            <!-- /.container -->
-
-        </div>
-        <!-- /#hot -->
-
-        <!-- *** HOT END *** -->
+        </section>
 
     </div>
     <!-- /#content -->
@@ -162,7 +159,6 @@ _________________________________________________________ -->
 <script src="js/jquery-1.11.0.min.js"></script>
 <script src="js/bootstrap.min.js"></script>
 <script src="js/js.cookie.js"></script>
-<script src="js/client.js"></script>
 <script src="js/jquery.cookie.js"></script>
 <script src="js/waypoints.min.js"></script>
 <script src="js/modernizr.js"></script>
@@ -183,56 +179,70 @@ _________________________________________________________ -->
         $("#navbar").load("navbar.html");
         $("#footer").load("footer.html");
 
+        function formatPrice(price) {
+            return '$' + Number(price).toFixed(2);
+        }
+
+        function productCard(element) {
+            var link = 'detail.html?id=' + encodeURIComponent(element.id);
+            var images = element.imageUrl || [];
+            var tags = element.tag || [];
+            var $card = $('<article class="home-card"></article>');
+            var $media = $('<a class="home-card-media"></a>').attr('href', link);
+            if (element.count != null && element.count < 5) {
+                $media.append($('<span class="home-card-badge"></span>').text(element.count > 0 ? 'Only ' + element.count + ' left' : 'Sold out'));
+            }
+            $media.append($('<img loading="lazy">').attr({src: images[0], alt: element.name}));
+            if (images[1]) {
+                $media.append($('<img class="alt" loading="lazy" alt="">').attr('src', images[1]));
+            }
+            var $body = $('<div class="home-card-body"></div>');
+            $body.append($('<span class="home-card-tags"></span>').text(tags.slice(0, 2).join(' · ')));
+            $body.append($('<h3></h3>').append($('<a></a>').attr('href', link).text(element.name)));
+            var $add = $('<button type="button" class="home-add"><i class="fa fa-shopping-cart"></i></button>')
+                .attr({'aria-label': 'Add ' + element.name + ' to cart', title: 'Add to cart'})
+                .on('click', function () {
+                    $(this).prop('disabled', true);
+                    addToCart(element.id);
+                });
+            $body.append($('<div class="home-card-foot"></div>')
+                .append($('<span class="price"></span>').text(formatPrice(element.price)))
+                .append($add));
+            return $card.append($media).append($body);
+        }
+
         $.getJSON('/catalogue', {size: 5}, function (data) {
+            var $grid = $('#hot-products').empty();
             if (data != null) {
                 $.each(data, function (index, element) {
-                    $('#hot-slider').append(
-                            '<div class="item">\
-                            <div class="product">\
-                                <div class="flip-container">\
-                                    <div class="flipper">\
-                                        <div class="front">\
-                                            <a href="detail.html?id=' + element.id + '">\
-                                            <img src="' + element.imageUrl[0] + '" alt="" class="img-responsive">\
-                                        </a>\
-                                    </div>\
-                                    <div class="back">\
-                                        <a href="detail.html?id=' + element.id + '">\
-                                            <img src="' + element.imageUrl[1] + '" alt="" class="img-responsive">\
-                                        </a>\
-                                    </div>\
-                                </div>\
-                            </div>\
-                            <a href="detail.html?id=' + element.id + '" class="invisible">\
-                                <img src="' + element.imageUrl[0] + '" alt="" class="img-responsive">\
-                            </a>\
-                            <div class="text">\
-                                <h3><a href="detail.html?id=' + element.id + '">' + element.name + '</a></h3>\
-                                <p class="price">$' + element.price + '</p>\
-                            </div>\
-                        </div>\
-                    </div>'
-                    );
+                    $grid.append(productCard(element));
                 });
-                $('.product-slider').owlCarousel({
-                    navigation: true, // Show next and prev buttons
-                    slideSpeed: 300,
-                    paginationSpeed: 400,
-                    afterInit: function () {
-                        $('.product-slider .item').css('visibility', 'visible');
-                    }
-                });
+                if (data.length > 0) {
+                    var featured = data[0];
+                    var $hero = $('#hero-featured').attr('href', 'detail.html?id=' + encodeURIComponent(featured.id));
+                    $hero.find('img').attr({src: featured.imageUrl[0], alt: featured.name});
+                    $hero.find('.name').text(featured.name);
+                    $hero.find('.price').text(formatPrice(featured.price));
+                }
+            }
+        }).fail(function () {
+            $('#hot-products').html('<div class="home-error">We could not load our socks right now. Please try again in a moment.</div>');
+        });
 
-                $('#main-slider').owlCarousel({
-                    navigation: true, // Show next and prev buttons
-                    slideSpeed: 300,
-                    paginationSpeed: 400,
-                    autoPlay: true,
-                    stopOnHover: true,
-                    singleItem: true,
-                    afterInit: ''
-                });
+        $.getJSON('/catalogue/size', function (data) {
+            if (data && data.size != null) {
+                $('#stat-styles').text(data.size);
+            }
+        });
 
+        $.getJSON('/tags', function (data) {
+            if (data && data.tags) {
+                $('#stat-tags').text(data.tags.length);
+                var $tags = $('#home-tags');
+                $.each(data.tags, function (index, tag) {
+                    $tags.append($('<li></li>').append(
+                        $('<a></a>').attr('href', 'category.html?tags=' + encodeURIComponent(tag)).text(tag)));
+                });
             }
         });
     })
